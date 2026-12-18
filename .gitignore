@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Notebooks & local scratch
+.ipynb_checkpoints/
+*.tmp
+*.log
+
+# Outputs & local calibration captures
+outputs/
+*.bag
+*.mcap
+
+# Editors & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

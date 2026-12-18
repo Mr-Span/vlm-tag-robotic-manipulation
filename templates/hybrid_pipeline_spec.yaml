@@ -1,0 +1,74 @@
+# Reference declarative configuration for a Hybrid Tag + VLM + 6-DoF Industrial Arm Cell
+
+cell:
+  name: "industrial-vlm-tag-cell-v1"
+  robot_model: "ur5e"  # Examples: ur5e, franka_panda, xarm6, abb_irb1200
+  base_frame: "base_link"
+  tcp_frame: "tool0"
+
+cameras:
+  overhead:
+    role: "eye_to_base"
+    type: "rgb_d"
+    optical_frame: "overhead_camera_color_optical_frame"
+    calibration_file: "config/hand_eye_overhead.yaml"
+    used_for: ["vlm_scene_understanding", "som_tagging", "workspace_fiducials"]
+  wrist:
+    role: "eye_in_hand"
+    type: "rgb_d"
+    optical_frame: "wrist_camera_color_optical_frame"
+    calibration_file: "config/hand_eye_wrist.yaml"
+    used_for: ["close_range_apriltag_lock", "foundationpose_6dof", "post_action_verify"]
+
+fiducial_tags:
+  family: "tag36h11"  # Options: tag36h11, tagStandard41h12, DICT_5X5_100, CHARUCO
+  detector: "isaac_ros_apriltag"  # Fallback: opencv_aruco
+  max_reprojection_error_px: 1.5
+  fixtures:
+    F1:
+      tag_id: 10
+      tag_size_m: 0.050
+      semantic_name: "Incoming Parts Tray A"
+      cad_offset_xyz_m: [0.0, 0.0, 0.02]
+    F2:
+      tag_id: 11
+      tag_size_m: 0.050
+      semantic_name: "Assembly Fixture Station"
+      cad_offset_xyz_m: [0.0, 0.0, 0.015]
+    F3:
+      tag_id: 12
+      tag_size_m: 0.050
+      semantic_name: "Reject / QA Inspection Bin"
+      cad_offset_xyz_m: [0.0, 0.0, 0.05]
+
+visual_prompting:
+  detector: "grounded_sam_2"
+  overlay_style: "dual_tag_som"
+  object_tag_prefix: "O"
+  fixture_tag_prefix: "F"
+  max_objects_per_frame: 20
+
+vlm_reasoner:
+  provider: "local_vllm"  # Options: local_vllm, gemini_robotics_er, openai_compatible
+  model: "Qwen/Qwen2.5-VL-7B-Instruct"
+  timeout_s: 8.0
+  min_confidence: 0.80
+  enforce_json_schema: true
+
+pose_and_grasp:
+  pose_estimator: "foundationpose"  # Model-based (CAD mesh) or model-free
+  grasp_generator: "graspgen"       # Alternatives: graspgen_x, anygrasp
+  min_grasp_score: 0.75
+  max_depth_nan_ratio: 0.30
+
+motion_and_safety:
+  planner: "moveit2_cumotion"       # Alternatives: moveit2_ompl, robodk_olp
+  approach_offset_m: 0.10
+  retreat_offset_m: 0.12
+  workspace_bounds_m:
+    x: [0.20, 0.80]
+    y: [-0.45, 0.45]
+    z: [0.02, 0.65]
+  max_cartesian_velocity_mps: 0.25
+  max_contact_force_n: 30.0
+  escalate_on_low_confidence: true

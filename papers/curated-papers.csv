@@ -1,0 +1,27 @@
+year,category,name,arxiv_id,url,key_contribution
+2023,Visual Prompting,Set-of-Mark (SoM),2310.11441,https://github.com/microsoft/SoM,Overlaid alphanumeric mask tags dramatically improve visual grounding in pretrained VLMs
+2023,Visual Grounding,VoxPoser,2307.05973,https://github.com/huangwl18/VoxPoser,Synthesizes composable 3D voxel affordance and obstacle value maps from language for zero-shot manipulation
+2023,6-DoF Perception,FoundationPose,2312.08344,https://github.com/NVlabs/FoundationPose,Unified CAD model-based and model-free 6-DoF pose estimation and tracking for novel objects
+2024,Spatial VLM,SpatialVLM,2401.12168,https://arxiv.org/abs/2401.12168,Endows VLMs with quantitative 3D metric spatial reasoning via internet-scale depth-lifted data
+2024,Visual Prompting,PIVOT,2402.07872,https://pivot-prompt.github.io/,Iterative visual prompting casting robotic control as iterative VQA over image-annotated proposals
+2024,Fiducial & Data Collection,UMI (Universal Manipulation Interface),2402.10329,https://github.com/real-stanford/universal_manipulation_interface,Handheld tag-tracked gripper for in-the-wild human demonstration transfer to robot arm policies
+2024,Visual Prompting,MOKA,2403.03174,https://github.com/MOKA-Manipulation/moka,Hierarchical mark-based visual prompting for open-world keypoint affordances and manipulation
+2024,Visual Prompting,CoPa,2403.08248,https://github.com/CoPa-manipulation/CoPa,Coarse-to-fine part-level SoM grounding and spatial constraints for general robotic manipulation
+2024,Dataset,DROID,2403.12945,https://droid-dataset.github.io,76k diverse real-world Franka manipulation trajectories across 564 scenes and 86 tasks
+2024,VLA,OpenVLA,2406.09246,https://github.com/openvla/openvla,Open-source 7B Vision-Language-Action model trained on 970k Open X-Embodiment episodes
+2024,Spatial VLM,RoboPoint,2406.10721,https://github.com/wentaoyuan/RoboPoint,Instruction-tuned open-weight VLM predicting exact 2D spatial affordance keypoints for robotics
+2024,Industrial Assembly,FORGE,2408.04587,https://noseworm.github.io/forge/,Force-guided RL exploration for contact-rich industrial assembly under high pose uncertainty
+2024,Visual Prompting,ReKep,2409.01652,https://github.com/huangwl18/ReKep,Relational keypoint constraints solved continuously for multi-stage reactive manipulation
+2024,VLA,pi0 (Physical Intelligence),2410.24164,https://github.com/Physical-Intelligence/openpi,Flow-matching action expert on PaliGemma 3B backbone for 50 Hz continuous dexterous control
+2025,VLA Tokenization,FAST,2501.09747,https://huggingface.co/lerobot/fast-action-tokenizer,DCT + BPE frequency-space action tokenization accelerating autoregressive VLA training and control
+2025,Fiducial Tags,iMarkers,2501.15505,https://github.com/snt-arg/iMarker_detector_standalone,Invisible fiducial markers (IR/UV/polarization) for unobtrusive robotic localization and manipulation
+2025,VLA Fine-Tuning,OpenVLA-OFT,2502.19645,https://github.com/moojink/openvla-oft,Parallel decoding + continuous action chunking achieving 25-50x faster OpenVLA inference and higher success
+2025,Dataset,AgiBot World Colosseo,2503.06669,https://github.com/AgiBot-World/AgiBot-World,1M+ multi-modal dual-arm manipulation trajectories across industrial and domestic environments
+2025,VLA,Isaac GR00T N1,2503.14734,https://github.com/NVIDIA/Isaac-GR00T,Dual-system open foundation model pairing System 2 VLM reasoning with System 1 diffusion action head
+2025,VLA,Gemini Robotics / Robotics-ER,2503.20020,https://arxiv.org/abs/2503.20020,Embodied reasoning VLM and cross-embodiment robotic manipulation models with motion transfer
+2025,VLA,pi0.5,2504.16054,https://github.com/Physical-Intelligence/openpi,Open-world generalist VLA co-trained across web knowledge verbal subtasks and multi-robot data
+2025,Edge VLA,SmolVLA,2506.01844,https://github.com/huggingface/lerobot,Compact efficient VLA integrated in LeRobot with asynchronous inference for consumer/edge GPUs
+2025,6-DoF Grasping,GraspGen,2507.13097,https://github.com/NVlabs/GraspGen,Diffusion-Transformer (DiT) framework for fast object-centric 6-DoF grasp generation
+2025,VLA,MolmoAct,2508.07917,https://arxiv.org/abs/2508.07917,Open-science Action Reasoning Model reasoning explicitly in 3D space and visual traces before acting
+2026,6-DoF Grasping,GraspGen-X,2606.00998,https://github.com/NVlabs/GraspGen,Cross-embodiment diffusion grasp generation generalizing zero-shot across grippers suction and hands
+2026,VLA,Microsoft VITRA,,https://github.com/microsoft/VITRA,3B VLA pretrained on 1M+ in-the-wild human hand interaction videos for human-to-robot transfer
